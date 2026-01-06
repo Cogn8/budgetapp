@@ -1,0 +1,5 @@
+{
+  "name": "StudentSaver AI",
+  "description": "A smart expense tracker designed specifically for students. It helps you set financial goals, analyze spending habits through AI-driven interviews, and generates personalized budgets and saving advice.",
+  "requestFramePermissions": []
+}
